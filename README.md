@@ -38,6 +38,8 @@ https://raw.githubusercontent.com/SP4CEBARsystems/leechblock-configuration/refs/
 4. Now you can paste each of your converted URLS inside the ["Load list of sites from URL" field](https://www.proginosko.com/leechblock/faq/load-from-url/) of each of your block sets in the settings page of the leechblock browser extension.
   - If you run out of block sets, you can visit the settings tab of the LeechBlock settings page to increase the number of block sets.
 
-## YT embed (not recommended)
+## YT embed (only when you do not have a youtube content blocker)
 If you want to redirect all YouTube videos to an embedded YouTube video player you can use [yt embed](https://github.com/SP4CEBARsystems/yt-embed/).
 Note that this doesn't help much in blocking YouTube's recommendations as it doesn't block end screens, and it has a recommendations bar below the video. So I recommend using [my other method](#how-to-block-all-of-youtubes-recommendations) instead. Also not that an embedded player is logged out to YouTube so you can not save a video to playlists or place comments.
+
+I use it on my iPad because it doesn't have uBlock origin or unhook or untrap. This may even help against the crashes I noticed from the youtube website on my iPad.
