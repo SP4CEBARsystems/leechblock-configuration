@@ -19,6 +19,7 @@
 +*youtube.com/watch
 +*youtube.com/analytics
 +*youtube.com/signin
++*youtube.com/a
 +*youtube.com/jubileeOosterhout
 +studio.youtube.com
 +music.youtube.com
