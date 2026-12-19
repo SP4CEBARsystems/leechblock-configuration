@@ -16,6 +16,10 @@
 *youtube.com/results?search_query=*kurzgesagt
 *youtube.com/@veritasium
 *youtube.com/results?search_query=*veritasium
+*youtube.com/*mumbo
+*youtube.com/*grian
+*youtube.com/*dani
+*youtube.com/*hacksmith
 
 *youtube.com/**list=UU1XvxnHFtWruS9egyFasP1Q
 *youtube.com/**list=WL
