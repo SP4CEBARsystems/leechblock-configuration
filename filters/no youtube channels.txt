@@ -8,12 +8,9 @@
 *youtube.com/results?search_query=*what+about+it
 *youtube.com/@scottmanley
 *youtube.com/results?search_query=*Scott*Manley
-*youtube.com/@colinfurze
-*youtube.com/results?search_query=*colin*furze
-*youtube.com/@kurzgesagt
-*youtube.com/results?search_query=*kurzgesagt
-*youtube.com/@veritasium
-*youtube.com/results?search_query=*veritasium
+*youtube.com/*colin*furze
+*youtube.com/*kurzgesagt
+*youtube.com/*veritasium
 *youtube.com/*mumbo
 *youtube.com/*grian
 *youtube.com/*dani
