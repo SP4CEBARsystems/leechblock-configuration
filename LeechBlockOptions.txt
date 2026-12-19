@@ -1,5 +1,5 @@
 setName1=Crave
-sites1=+lowresnx.inutilis.com/deletepost.php +lowresnx.inutilis.com/docs +lowresnx.inutilis.com/edituser.php +lowresnx.inutilis.com/help.php +lowresnx.inutilis.com/images +lowresnx.inutilis.com/login.php +lowresnx.inutilis.com/player.php +lowresnx.inutilis.com/posting.php +lowresnx.inutilis.com/topic.php +lowresnx.inutilis.com/uploads +lowresnx.inutilis.com/user.php lowresnx.inutilis.com lowresnx.inutilis.com/notifications.php sp4cebar.com/SC-Bank-Generator sp4cebar.com/nx-editor
+sites1=lowresnx.inutilis.com sp4cebar.com/SC-Bank-Generator sp4cebar.com/nx-editor
 sortSites1=true
 times1=0000-2400
 limitMins1=
@@ -107,7 +107,7 @@ regexpAllow2=
 regexpKeyword2=
 ignoreHash2=true
 setName3=no youtube ui
-sites3=*youtube.com +*youtube.com/@ +*youtube.com/account +*youtube.com/analytics +*youtube.com/channel/ +*youtube.com/clip +*youtube.com/embed +*youtube.com/feed +*youtube.com/feed/history +*youtube.com/feed/library +*youtube.com/jubileeOosterhout +*youtube.com/live +*youtube.com/logout +*youtube.com/paid_memberships +*youtube.com/playlist +*youtube.com/redirect +*youtube.com/reporthistory +*youtube.com/results +*youtube.com/shorts +*youtube.com/signin +*youtube.com/upload +*youtube.com/watch +music.youtube.com +studio.youtube.com
+sites3=*youtube.com +*youtube.com/@ +*youtube.com/a +*youtube.com/account +*youtube.com/analytics +*youtube.com/channel/ +*youtube.com/clip +*youtube.com/embed +*youtube.com/feed +*youtube.com/feed/history +*youtube.com/feed/library +*youtube.com/jubileeOosterhout +*youtube.com/live +*youtube.com/logout +*youtube.com/paid_memberships +*youtube.com/playlist +*youtube.com/redirect +*youtube.com/reporthistory +*youtube.com/results +*youtube.com/shorts +*youtube.com/signin +*youtube.com/upload +*youtube.com/watch +music.youtube.com +studio.youtube.com
 sortSites3=true
 times3=0000-2400
 limitMins3=
@@ -161,7 +161,7 @@ regexpAllow3=
 regexpKeyword3=
 ignoreHash3=true
 setName4=don't visit youtube channels
-sites4=*youtube.com/**list=PLrINjT-RUPltqxT9cUlmAeePx5Gm2W9mr *youtube.com/**list=PLrINjT-RUPlu2LPrjnE9vBSgzV-01YemR *youtube.com/**list=PLrINjT-RUPlu63uieoWDRLZmr5BhFmGhh *youtube.com/**list=PLrINjT-RUPlu7A2oDrMb8C4LFsf_9hKHN *youtube.com/**list=PLrINjT-RUPlua6_3hJ9-O-_DZofWZ0yKl *youtube.com/**list=UU1XvxnHFtWruS9egyFasP1Q *youtube.com/**list=WL *youtube.com/@colinfurze *youtube.com/@corridor *youtube.com/@corridorcrew *youtube.com/@kurzgesagt *youtube.com/@scottmanley *youtube.com/@thehacksmith *youtube.com/@veritasium *youtube.com/@whataboutit *youtube.com/results?search_query=*Scott*Manley *youtube.com/results?search_query=*colin*furze *youtube.com/results?search_query=*corridor*crew *youtube.com/results?search_query=*corridor*digital *youtube.com/results?search_query=*hacksmith *youtube.com/results?search_query=*kurzgesagt *youtube.com/results?search_query=*spacex *youtube.com/results?search_query=*veritasium *youtube.com/results?search_query=*wai *youtube.com/results?search_query=*what+about+it +*youtube.com/@FrontrunnersMinistries +*youtube.com/@GoJesusGroup +*youtube.com/@ImpactVideoMinistries +*youtube.com/@JonathanShuttlesworth +*youtube.com/@LivingWaters +*youtube.com/@RobertsLiardon +*youtube.com/@SP4CEBAR +*youtube.com/@jubileeNederland +*youtube.com/@riverchurchnl +*youtube.com/@rodneyhowardbrowne +*youtube.com/channel/UCNtSJKxSW7GsohL8g3aN_Zg +music.youtube.com +studio.youtube.com
+sites4=*youtube.com/**list=PLrINjT-RUPltqxT9cUlmAeePx5Gm2W9mr *youtube.com/**list=PLrINjT-RUPlu2LPrjnE9vBSgzV-01YemR *youtube.com/**list=PLrINjT-RUPlu63uieoWDRLZmr5BhFmGhh *youtube.com/**list=PLrINjT-RUPlu7A2oDrMb8C4LFsf_9hKHN *youtube.com/**list=PLrINjT-RUPlua6_3hJ9-O-_DZofWZ0yKl *youtube.com/**list=UU1XvxnHFtWruS9egyFasP1Q *youtube.com/**list=WL *youtube.com/*colin*furze *youtube.com/*dani *youtube.com/*grian *youtube.com/*hacksmith *youtube.com/*kurzgesagt *youtube.com/*mumbo *youtube.com/*scott*manley *youtube.com/*veritasium *youtube.com/@corridor *youtube.com/@corridorcrew *youtube.com/@whataboutit *youtube.com/results?search_query=*collin*furze *youtube.com/results?search_query=*corridor*crew *youtube.com/results?search_query=*corridor*digital *youtube.com/results?search_query=*spacex *youtube.com/results?search_query=*wai *youtube.com/results?search_query=*what+about+it +*youtube.com/@FrontrunnersMinistries +*youtube.com/@GoJesusGroup +*youtube.com/@ImpactVideoMinistries +*youtube.com/@JonathanShuttlesworth +*youtube.com/@LivingWaters +*youtube.com/@RobertsLiardon +*youtube.com/@SP4CEBAR +*youtube.com/@jubileeNederland +*youtube.com/@riverchurchnl +*youtube.com/@rodneyhowardbrowne +*youtube.com/channel/UCNtSJKxSW7GsohL8g3aN_Zg +music.youtube.com +studio.youtube.com
 sortSites4=true
 times4=0000-2400
 limitMins4=
@@ -442,7 +442,7 @@ timerSize=1
 timerLocation=0
 timerMaxHours=24
 timerBadge=true
-orm=30
+orm=10
 orln=
 orlp=
 ora=2
