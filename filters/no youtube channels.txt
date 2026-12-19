@@ -10,8 +10,6 @@
 *youtube.com/results?search_query=*Scott*Manley
 *youtube.com/@colinfurze
 *youtube.com/results?search_query=*colin*furze
-*youtube.com/@thehacksmith
-*youtube.com/results?search_query=*hacksmith
 *youtube.com/@kurzgesagt
 *youtube.com/results?search_query=*kurzgesagt
 *youtube.com/@veritasium
