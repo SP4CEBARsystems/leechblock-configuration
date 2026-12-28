@@ -3,11 +3,11 @@
 *youtube.com/@corridorcrew
 *youtube.com/results?search_query=*corridor*crew
 *youtube.com/@whataboutit
-*youtube.com/results?search_query=*spacex
 *youtube.com/results?search_query=*wai
 *youtube.com/results?search_query=*what+about+it
 *youtube.com/results?search_query=*collin*furze
 
+*youtube.com/*spacex
 *youtube.com/*colin*furze
 *youtube.com/*scott*manley
 *youtube.com/*kurzgesagt
@@ -16,6 +16,20 @@
 *youtube.com/*grian
 *youtube.com/*dani
 *youtube.com/*hacksmith
+*youtube.com/*BrickTechnology
+*youtube.com/*ElectroBOOM
+*youtube.com/*zedaph
+*youtube.com/*EverydayAstronaut
+*youtube.com/*elementanimation
+*youtube.com/*preston*goes
+*youtube.com/*RealEngineering
+*youtube.com/*Zac*Alsop
+*youtube.com/*The*Tekkit*Realm
+*youtube.com/*fern-tv
+*youtube.com/*Nile*Red
+*youtube.com/*Nile*Blue
+*youtube.com/*william*osman
+*youtube.com/*michael*reeves
 
 *youtube.com/**list=UU1XvxnHFtWruS9egyFasP1Q
 *youtube.com/**list=WL
