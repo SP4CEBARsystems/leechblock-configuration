@@ -24,20 +24,13 @@
 *youtube.com/*michael*reeves
 *youtube.com/*Zac*Alsop
 
-*youtube.com/*corridordigital
-*youtube.com/*corridor+digital
-*youtube.com/*corridorcrew
-*youtube.com/*corridor+crew
-*youtube.com/*BrickTechnology
-*youtube.com/*Brick+Technology
-*youtube.com/*ElectroBOOM
-*youtube.com/*Electro+BOOM
-*youtube.com/*EverydayAstronaut
-*youtube.com/*Everyday+Astronaut
-*youtube.com/*elementanimation
-*youtube.com/*element+animation
-*youtube.com/*RealEngineering
-*youtube.com/*Real+Engineering
+*youtube.com/*Everyday*Astronaut
+*youtube.com/*corridor*digital
+*youtube.com/*corridor*crew
+*youtube.com/*Brick*Technology
+*youtube.com/*Electro*BOOM
+*youtube.com/*element*animation
+*youtube.com/*Real*Engineering
 
 *youtube.com/**list=UU1XvxnHFtWruS9egyFasP1Q
 *youtube.com/**list=WL
