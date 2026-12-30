@@ -1,5 +1,6 @@
 *youtube.com/@corridor
 *youtube.com/@whataboutit
+*youtube.com/@nosplus
 *youtube.com/results?search_query=*wai
 *youtube.com/results?search_query=*what+about+it
 
@@ -11,18 +12,35 @@
 *youtube.com/*dani
 *youtube.com/*hacksmith
 *youtube.com/*zedaph
+*youtube.com/*iskall
 *youtube.com/*fern-tv
+*youtube.com/*neuralink
+*youtube.com/*Siliconversations
+
+*youtube.com/*good*times*with*scar
+*youtube.com/*linus*tech*tips
+*youtube.com/*standup*math
+*youtube.com/*daily*dose*of*internet
+*youtube.com/*battle*bots
+*youtube.com/*Nile*Red
+*youtube.com/*Nile*Blue
+*youtube.com/*preston*goes
+*youtube.com/*The*Tekkit*Realm
+*youtube.com/*mrbeast
+*youtube.com/*jerry*rig*everything
 
 *youtube.com/*colin*furze
 *youtube.com/*collin*furze
 *youtube.com/*scott*manley
-*youtube.com/*preston*goes
-*youtube.com/*The*Tekkit*Realm
-*youtube.com/*Nile*Red
-*youtube.com/*Nile*Blue
 *youtube.com/*william*osman
 *youtube.com/*michael*reeves
 *youtube.com/*Zac*Alsop
+*youtube.com/*tom*scott
+*youtube.com/*james*bruton
+*youtube.com/*max*fosh
+*youtube.com/*Lubach
+*youtube.com/*Jan*Willem
+*youtube.com/*matt*lowne
 
 *youtube.com/*Everyday*Astronaut
 *youtube.com/*corridor*digital
