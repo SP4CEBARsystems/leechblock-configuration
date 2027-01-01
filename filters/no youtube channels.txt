@@ -57,6 +57,8 @@
 *youtube.com/**list=PLrINjT-RUPlua6_3hJ9-O-_DZofWZ0yKl
 *youtube.com/**list=PLrINjT-RUPlu2LPrjnE9vBSgzV-01YemR
 *youtube.com/**list=PLrINjT-RUPlu7A2oDrMb8C4LFsf_9hKHN
+*youtube.com/feed/subscriptions
+*youtube.com/feed/trending
 
 +*youtube.com/@FrontrunnersMinistries
 +*youtube.com/@ImpactVideoMinistries
